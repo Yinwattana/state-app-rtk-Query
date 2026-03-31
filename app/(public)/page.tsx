@@ -1,5 +1,6 @@
 
 import Card from "@/components/card";
+import { CardPattern } from "@/components/patterns/p-card-7";
 import TextCard from "@/components/text-card";
 import { useAppSelector } from "@/lib/hooks";
 import Image from "next/image";
@@ -14,7 +15,10 @@ export default function Home() {
       <div className="w-1/4">
         <TextCard/>
       </div>
-
+      <div>
+        
+      </div>
+        <CardPattern/>
     </div>
   );
 }

@@ -1,6 +1,7 @@
 "use client"
 import { decrement, increment } from "@/lip/features/counter/counterSlice";
 import { useAppDispatch, useAppSelector } from "@/lip/hooks";
+import { Button } from "./ui/button";
 
 
 export default function Card(){
@@ -11,8 +12,8 @@ export default function Card(){
     return(
         <section>
             <h2>{count}</h2>
-            <button onClick={()=> dispatch(increment())}>Increase</button>
-            <button onClick={()=> dispatch(decrement())}>Decrease</button>
+            <Button onClick={()=> dispatch(increment())}>Increase</Button>
+            <Button onClick={()=> dispatch(decrement())}>Decrease</Button>
         </section>
     )
 }
